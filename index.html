@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Öküzün'den Sana ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="heart-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <div class="container">
+        <div id="login-page">
+            <h1>Hoş Geldin Sevgilim</h1>
+            <p style="color: #d81b60; font-weight: bold;">İpucu: Kişisel Öküzün</p>
+            <input type="password" id="password" placeholder="Şifreyi Gir">
+            <button onclick="checkPassword()">Giriş Yap</button>
+            <p id="error-message" style="color: red; margin-top: 10px;"></p>
+        </div>
+
+        <div id="content-page" style="display: none;">
+            <h2 id="question">Ben senin hep kişisel öküzün olacağım. Seni çok seviyorum, sen de beni seviyor musun?</h2>
+            <div class="button-group">
+                <button id="yes-button">Evet</button>
+                <button id="no-button">Hayır</button>
+            </div>
+
+            <div id="main-content" style="display: none;">
+                <p class="day-counter">BERABER **183.** GÜNÜMÜZ! 🎉</p>
+
+                <h3>En Güzel Anılarımızdan</h3>
+                <div class="gallery">
+                    <img src="foto1.jpg" alt="Anı Fotoğrafı 1">
+                    <img src="foto2.jpg" alt="Anı Fotoğrafı 2">
+                </div>
+
+                <h3>Bana Çaldığın İlk Şarkı Buydu...</h3>
+                <iframe width="400" height="225" src="https://www.youtube.com/embed/HhF_Q1U3G4I?si=WpXwH-m5Lh44u0Jv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <h3>İlk Buluşma Yerimiz ❤️</h3>
+                <iframe src="https://maps.app.goo.gl/Nmyc9duwign5DUtN6?g_st=ipc" width="400" height="300" style="border:0; margin-top: 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            
+                <button id="continue-button" style="margin-top: 30px;" onclick="window.location.href='sudoku.html'">Devam Et 🧩</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
